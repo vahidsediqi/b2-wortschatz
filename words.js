@@ -462,6 +462,21 @@ window.WORDS = {
     { k: 8, w: "anbraten", sep: "brät an", bsp: "Brate die Zwiebeln kurz in Öl an.", en: "to sear, to fry briefly", fa: "کمی سرخ کردن", ex: "غذا را در روغن داغ برای مدت کوتاه سرخ کردن. صرف فعل نامنظم است: du brätst an، er brät an." },
     { k: 8, w: "ablöschen", sep: "löscht ab", bsp: "Lösche das Gemüse mit heißer Gemüsebrühe ab.", en: "to deglaze (add liquid)", fa: "مایع اضافه کردن به (غذای سرخ‌شده)", ex: "بعد از سرخ کردن، آب یا آب‌گوشت روی غذا در تابه ریختن." },
     { k: 8, w: "werben", prep: "mit + D.", bsp: "Das Restaurant wirbt mit einem entspannenden Ambiente.", en: "to advertise with", fa: "تبلیغ کردن با", ex: "برای چیزی تبلیغ کردن و ویژگی خوبش را نشان دادن. صرف نامنظم: er wirbt. با mit و داتیو می‌آید." },
+
+    // Kapitel 8: Kochen und Arbeit in der Küche
+    { k: 8, w: "sieben", bsp: "Sieb das Mehl, bevor du den Teig machst.", en: "to sift, to sieve", fa: "الک کردن", ex: "آرد یا چیزی را از الک (das Sieb) رد کردن. با عدد sieben (۷) اشتباه نشود." },
+    { k: 8, w: "hacken", bsp: "Hack die Petersilie ganz fein.", en: "to chop", fa: "خرد کردن (ریز)", ex: "سبزی، پیاز یا مغز را با چاقو خیلی ریز کردن." },
+    { k: 8, w: "reiben", bsp: "Reib den Käse über die Nudeln.", en: "to grate", fa: "رنده کردن", ex: "با رنده (die Reibe) چیزی را ریز کردن؛ مثلاً پنیر یا هویج. Perfekt: gerieben." },
+    { k: 8, w: "braten", bsp: "Ich brate das Fleisch in der Pfanne.", en: "to fry, to roast", fa: "سرخ کردن، کباب کردن", ex: "غذا را در روغن داغ یا در فر پختن. صرف نامنظم: du brätst، er brät، Perfekt: gebraten." },
+    { k: 8, w: "backen", bsp: "Am Wochenende backe ich einen Kuchen.", en: "to bake", fa: "پختن (در فر)", ex: "نان، کیک یا شیرینی را در فر پختن." },
+    { k: 8, w: "rühren", bsp: "Rühr die Soße, damit sie nicht anbrennt.", en: "to stir", fa: "هم زدن", ex: "با قاشق مایع یا غذا را در قابلمه هم زدن. umrühren هم همین معنی را دارد." },
+    { k: 8, w: "dünsten", bsp: "Das Gemüse wird mit wenig Wasser gedünstet.", en: "to steam, to braise", fa: "بخارپز کردن، با آب کم پختن", ex: "غذا را با کمی آب یا روغن و درِ بسته، آرام پختن." },
+    { k: 8, w: "bewahren", bsp: "Lebensmittel muss man kühl und trocken bewahren.", en: "to keep, to store; to preserve", fa: "نگه داشتن، حفظ کردن", ex: "چیزی را در جای درست نگه داشتن. aufbewahren هم زیاد می‌آید. Ruhe bewahren یعنی آرامش خود را حفظ کردن." },
+    { k: 8, w: "überprüfen", bsp: "Wir überprüfen jeden Morgen die Temperatur im Kühlraum.", en: "to check, to inspect", fa: "بررسی کردن، کنترل کردن", ex: "دقیق نگاه کردن که چیزی درست است. شکل قوی‌تر prüfen. جداشدنی نیست: er überprüft." },
+    { k: 8, w: "bedienen", bsp: "Ich kann die neue Kaffeemaschine noch nicht bedienen.", en: "to operate (a machine); to serve (guests)", fa: "کار کردن با (دستگاه)؛ پذیرایی کردن", ex: "دو معنی دارد: eine Maschine bedienen یعنی دستگاه را به کار انداختن. Gäste bedienen یعنی از مهمانان در رستوران پذیرایی کردن." },
+    { k: 8, w: "achten", prep: "auf + A.", bsp: "In der Küche muss man besonders auf Hygiene achten.", en: "to pay attention to", fa: "توجه کردن به، مراقب بودن", ex: "با auf و حالت آکوزاتیو می‌آید. Achten Sie darauf, dass … یعنی دقت کنید که …" },
+    { k: 8, w: "dokumentieren", bsp: "Alle Kontrollen werden in einer Liste dokumentiert.", en: "to document, to record", fa: "ثبت کردن، مستند کردن", ex: "چیزی را کتبی ثبت کردن تا بعداً بشود ثابتش کرد؛ مثلاً دمای یخچال یا ساعت کار." },
+    { k: 8, w: "anrichten", sep: "richtet an", bsp: "Der Koch richtet das Essen schön auf dem Teller an.", en: "to arrange, to plate (food)", fa: "چیدن غذا در بشقاب، سرو کردن", ex: "غذا را زیبا در بشقاب گذاشتن. معنی دوم: Schaden anrichten یعنی خسارت زدن." },
   ],
 
   adjektive: [
